@@ -1,7 +1,7 @@
+### 2021/04/28
+* [[ MongoDB ]]
+* [[ Redis ]]
 ### 2021/04/27
 * [[ Ajax 그리고 CSR,SSR]]
 * [[ AIOHTTP vs Flask ]]
 * [[ Python Upgrade 후 서버 장애 ]]
-### 2021/04/28
-* [[ MongoDB ]]
-* [[ Redis ]]
