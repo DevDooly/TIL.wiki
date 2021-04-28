@@ -12,3 +12,12 @@
 * 이미지를 추출하고 스트리밍하려면 추가 코드가 필요합니다.
 * 웹 서버, 파일 시스템의 이미지에 액세스하려면 특수 코딩 또는 처리가 필요합니다.
 
+## Three Ways of Storing and Accessing Lots of Images in Python
+ - https://realpython.com/storing-images-in-python/
+
+#### FileSystem(disk)
+#### LMDB
+#### HDF5
+
+위 세가지에 대한 공부와 설명은 다른 페이지에서 이어나가겠음.
+### 
