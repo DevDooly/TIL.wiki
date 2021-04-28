@@ -4,3 +4,4 @@
 * [[ Python Upgrade 후 서버 장애 ]]
 ### 2021/04/28
 * [[ MongoDB ]]
+* [[ Redis ]]
