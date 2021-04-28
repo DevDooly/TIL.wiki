@@ -1,6 +1,7 @@
 ### 2021/04/28
 * [[ MongoDB ]]
 * [[ Redis 기본 ]]
+* [[ 이미지 저장 및 관리(Database) ]]
 ### 2021/04/27
 * [[ Ajax 그리고 CSR,SSR]]
 * [[ AIOHTTP vs Flask ]]
