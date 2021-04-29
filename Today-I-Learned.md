@@ -3,9 +3,9 @@
 * [[ Redis 기본 ]]
 * [[ 이미지 저장 및 관리(Database) ]]
 * [[ HDF5 ]]
-* [[ LMDB (Sysmas Lightning Memory-mapped Database) ]]
-* [[ KAFKA ]]
-* [[ Electron ]]
+* ~~[[ LMDB (Sysmas Lightning Memory-mapped Database) ]]~~
+* ~~[[ KAFKA ]]~~
+* ~~[[ Electron ]]~~
 ### 2021/04/27
 * [[ Ajax 그리고 CSR,SSR]]
 * [[ AIOHTTP vs Flask ]]
