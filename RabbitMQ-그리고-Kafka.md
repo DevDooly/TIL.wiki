@@ -6,3 +6,4 @@
 
 ## Tutorials
 * https://www.rabbitmq.com/getstarted.html 
+* https://kafka.apache.org/quickstart
