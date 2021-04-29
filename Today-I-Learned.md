@@ -1,16 +1,15 @@
 ### 당일 정리하지 못한 내용은 cancelline 처리
 ### 2021/04/29
 * [[ LMDB (Sysmas Lightning Memory-mapped Database) ]]
-* [[ KAFKA ]]
 * [[ Electron ]]
-* [[ RabbitMQ ]]
+* [[ RabbitMQ & Kafka ]]
 ### 2021/04/28
 * [[ MongoDB ]]
 * [[ Redis 기본 ]]
 * [[ 이미지 저장 및 관리(Database) ]]
 * [[ HDF5 ]]
 * ~~[[ LMDB (Sysmas Lightning Memory-mapped Database) ]]~~
-* ~~[[ KAFKA ]]~~
+* ~~[[ RabbitMQ & Kafka ]]~~
 * ~~[[ Electron ]]~~
 ### 2021/04/27
 * [[ Ajax 그리고 CSR,SSR]]
