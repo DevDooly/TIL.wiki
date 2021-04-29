@@ -3,6 +3,7 @@
 * [[ LMDB (Sysmas Lightning Memory-mapped Database) ]]
 * [[ Electron ]]
 * [[ RabbitMQ 그리고 Kafka ]]
+* [[ 고가용성 ]]
 ### 2021/04/28
 * [[ MongoDB ]]
 * [[ Redis 기본 ]]
