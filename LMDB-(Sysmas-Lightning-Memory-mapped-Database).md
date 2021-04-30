@@ -32,3 +32,4 @@ LMDB fully exploits the operating system’s buffer cache
 32KB of object code and 6KLOC of C
 fits in CPU L1 cache for maximum performance
 
+https://symas.com/lmdb/
