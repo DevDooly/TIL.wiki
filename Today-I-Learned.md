@@ -1,4 +1,6 @@
 ### 당일 정리하지 못한 내용은 cancelline 처리
+### 2021/04/30
+* [[ LMDB (Sysmas Lightning Memory-mapped Database) ]]
 ### 2021/04/29
 * [[ LMDB (Sysmas Lightning Memory-mapped Database) ]]
 * [[ Electron ]]
