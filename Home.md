@@ -4,7 +4,7 @@
 
 평상시에는 개인 위키에 정리하고 있었지만 많이 부족하다고 생각했다.
 
-* [[ TIL | Today I Learned ]]
+* [[ TIL | 1. Today I Learned ]]
 * [[ Toy Project ]]
 * Side Project
 * Daily Commit
