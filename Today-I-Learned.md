@@ -1,6 +1,6 @@
 ### 당일 정리하지 못한 내용은 cancelline 처리
 ### 2021/05/03
-* [[ RabbitMQ handle bit message ]]
+* [[ RabbitMQ handle big message ]]
 ### 2021/05/02
 * [[ 스드메 ]]
 * [[ 종부세 ]]
